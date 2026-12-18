@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="NOKVYN App Icon">
+  <defs>
+    <linearGradient id="bgObsidian" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#121622"/>
+      <stop offset="55%" stop-color="#090B10"/>
+      <stop offset="100%" stop-color="#050608"/>
+    </linearGradient>
+    <linearGradient id="goldPrism" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#F7D488"/>
+      <stop offset="50%" stop-color="#D9A441"/>
+      <stop offset="100%" stop-color="#9A6B1E"/>
+    </linearGradient>
+    <linearGradient id="cyanCore" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <radialGradient id="ambientGlow" cx="52%" cy="48%" r="46%">
+      <stop offset="0%" stop-color="#D9A441" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#38BDF8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#050608" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000000" flood-opacity="0.65"/>
+    </filter>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="116" fill="url(#bgObsidian)" stroke="#23293A" stroke-width="4"/>
+  <rect x="28" y="28" width="456" height="456" rx="104" fill="url(#ambientGlow)"/>
+  <!-- Precision Orbital Ring -->
+  <circle cx="256" cy="256" r="158" fill="none" stroke="#D9A441" stroke-opacity="0.16" stroke-width="2"/>
+  <path d="M 256 98 A 158 158 0 0 1 404 202" fill="none" stroke="url(#goldPrism)" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Architectural Play Prism -->
+  <g filter="url(#softShadow)">
+    <path d="M 192 154 L 352 256 L 192 358 L 192 308 L 284 256 L 192 204 Z" fill="url(#goldPrism)"/>
+    <path d="M 192 222 L 252 256 L 192 290 Z" fill="url(#cyanCore)"/>
+  </g>
+  <!-- CORE AI Focal Node -->
+  <circle cx="364" cy="256" r="11" fill="#38BDF8"/>
+  <circle cx="364" cy="256" r="21" fill="none" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="2.5"/>
+</svg>

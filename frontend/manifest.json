@@ -1,0 +1,20 @@
+{
+  "name": "NOKVYN — نوكفين",
+  "short_name": "NOKVYN",
+  "description": "تطبيق فيديو شخصي فاخر مدعوم بالذكاء الاصطناعي CORE AI",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#07080C",
+  "theme_color": "#07080C",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "/brand/logo-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 400" width="360" height="400" role="img" aria-label="NOKVYN Vertical Logo">
+  <defs>
+    <linearGradient id="vBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#131724"/>
+      <stop offset="100%" stop-color="#07080C"/>
+    </linearGradient>
+    <linearGradient id="vGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7D488"/>
+      <stop offset="55%" stop-color="#D9A441"/>
+      <stop offset="100%" stop-color="#A67422"/>
+    </linearGradient>
+    <linearGradient id="vCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(88, 32)">
+    <rect x="0" y="0" width="184" height="184" rx="46" fill="url(#vBg)" stroke="#252C3F" stroke-width="2.5"/>
+    <circle cx="92" cy="92" r="62" fill="none" stroke="#D9A441" stroke-opacity="0.2" stroke-width="2"/>
+    <path d="M 66 52 L 132 92 L 66 132 L 66 112 L 103 92 L 66 72 Z" fill="url(#vGold)"/>
+    <path d="M 66 79 L 89 92 L 66 105 Z" fill="url(#vCyan)"/>
+    <circle cx="138" cy="92" r="5.5" fill="#38BDF8"/>
+  </g>
+  <text x="180" y="286" text-anchor="middle" font-family="'Space Grotesk', 'Inter', system-ui, sans-serif" font-size="48" font-weight="700" letter-spacing="10" fill="#F3F5F9">NOKVYN</text>
+  <text x="180" y="326" text-anchor="middle" font-family="'IBM Plex Sans Arabic', system-ui, sans-serif" font-size="22" font-weight="600" fill="#D9A441">نـوكـفـيـن</text>
+  <text x="180" y="358" text-anchor="middle" font-family="'Inter', system-ui, sans-serif" font-size="13" font-weight="500" letter-spacing="3" fill="#64748B">PRIVATE VIDEO INTELLIGENCE</text>
+</svg>

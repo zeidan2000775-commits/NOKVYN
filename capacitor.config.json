@@ -1,0 +1,17 @@
+{
+  "appId": "com.nokvyn.personal",
+  "appName": "NOKVYN",
+  "webDir": "frontend",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  },
+  "android": {
+    "backgroundColor": "#07080C",
+    "allowMixedContent": true
+  },
+  "ios": {
+    "backgroundColor": "#07080C",
+    "contentInset": "automatic"
+  }
+}

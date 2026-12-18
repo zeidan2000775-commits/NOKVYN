@@ -1,0 +1,47 @@
+/* NOKVYN Bilingual Dictionary — Arabic RTL (Default) & English LTR */
+window.NOKVYN_I18N = {
+  ar: {
+    home: 'الرئيسية',
+    recommended: 'المقترحة لك',
+    search: 'البحث المتقدم',
+    watch: 'المشغل الذكي',
+    history: 'سجل المشاهدة',
+    watch_later: 'المشاهدة لاحقاً',
+    favorites: 'المفضلة',
+    subscriptions: 'الاشتراكات',
+    channels: 'القنوات',
+    playlists: 'قوائم التشغيل',
+    ai_hub: 'مركز CORE AI',
+    dashboard: 'لوحة التحكم',
+    settings: 'إعدادات الحساب',
+    search_placeholder: 'ابحث في مكتبتك، النصوص، الملاحظات، أو YouTube...',
+    import_btn: 'إضافة فيديو',
+    offline_msg: 'أنت غير متصل بالإنترنت حالياً — يمكنك استعراض مكتبتك المحلية وملاحظاتك وبطاقاتك، بينما يتطلب تشغيل YouTube اتصالاً.',
+    personal_badge: 'خاص',
+    nav_main: 'المشاهدة والاكتشاف',
+    nav_library: 'مكتبتك الشخصية',
+    nav_intel: 'الذكاء والتحكم'
+  },
+  en: {
+    home: 'Home',
+    recommended: 'Recommended',
+    search: 'Advanced Search',
+    watch: 'Smart Player',
+    history: 'Watch History',
+    watch_later: 'Watch Later',
+    favorites: 'Favorites',
+    subscriptions: 'Subscriptions',
+    channels: 'Channels',
+    playlists: 'Playlists',
+    ai_hub: 'CORE AI Hub',
+    dashboard: 'Control Panel',
+    settings: 'Account Settings',
+    search_placeholder: 'Search library, transcripts, notes, or YouTube...',
+    import_btn: 'Add Video',
+    offline_msg: 'You are currently offline — local library, notes, and flashcards remain available; YouTube playback requires connectivity.',
+    personal_badge: 'PRIVATE',
+    nav_main: 'Watch & Discover',
+    nav_library: 'Personal Library',
+    nav_intel: 'Intelligence & Control'
+  }
+};
